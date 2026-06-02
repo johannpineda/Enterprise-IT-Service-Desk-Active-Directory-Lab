@@ -12,9 +12,6 @@
 
 <br>
 
-### 🎯 Simulating Real Enterprise IT Operations
-
-From Service Desk Analyst ➜ L2 Support ➜ Junior Systems Administrator
 
 </div>
 
